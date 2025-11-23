@@ -1,0 +1,331 @@
+[
+  {
+    "symbol": "RELIANCE.NS",
+    "price": "1546.60",
+    "ema200": "1410.27",
+    "rsi": "74.26",
+    "signal": "NEUTRAL"
+  },
+  {
+    "symbol": "HDFCBANK.NS",
+    "price": "998.05",
+    "ema200": "954.45",
+    "rsi": "55.08",
+    "signal": "NEUTRAL"
+  },
+  {
+    "symbol": "ICICIBANK.NS",
+    "price": "1369.50",
+    "ema200": "1373.74",
+    "rsi": "49.75",
+    "signal": "NEUTRAL"
+  },
+  {
+    "symbol": "INFY.NS",
+    "price": "1545.00",
+    "ema200": "1569.42",
+    "rsi": "58.63",
+    "signal": "NEUTRAL"
+  },
+  {
+    "symbol": "TCS.NS",
+    "price": "3150.60",
+    "ema200": "3325.11",
+    "rsi": "63.19",
+    "signal": "NEUTRAL"
+  },
+  {
+    "symbol": "ITC.NS",
+    "price": "407.85",
+    "ema200": "420.08",
+    "rsi": "49.40",
+    "signal": "NEUTRAL"
+  },
+  {
+    "symbol": "AXISBANK.NS",
+    "price": "1275.80",
+    "ema200": "1157.65",
+    "rsi": "68.70",
+    "signal": "NEUTRAL"
+  },
+  {
+    "symbol": "KOTAKBANK.NS",
+    "price": "2087.80",
+    "ema200": "2043.62",
+    "rsi": "45.40",
+    "signal": "NEUTRAL"
+  },
+  {
+    "symbol": "SBIN.NS",
+    "price": "972.60",
+    "ema200": "843.55",
+    "rsi": "69.71",
+    "signal": "NEUTRAL"
+  },
+  {
+    "symbol": "BHARTIARTL.NS",
+    "price": "2162.70",
+    "ema200": "1881.92",
+    "rsi": "67.97",
+    "signal": "NEUTRAL"
+  },
+  {
+    "symbol": "BAJFINANCE.NS",
+    "price": "1004.10",
+    "ema200": "926.78",
+    "rsi": "43.34",
+    "signal": "NEUTRAL"
+  },
+  {
+    "symbol": "ASIANPAINT.NS",
+    "price": "2876.60",
+    "ema200": "2499.05",
+    "rsi": "75.95",
+    "signal": "NEUTRAL"
+  },
+  {
+    "symbol": "MARUTI.NS",
+    "price": "15977.00",
+    "ema200": "13954.59",
+    "rsi": "55.38",
+    "signal": "NEUTRAL"
+  },
+  {
+    "symbol": "HCLTECH.NS",
+    "price": "1608.00",
+    "ema200": "1569.76",
+    "rsi": "60.33",
+    "signal": "NEUTRAL"
+  },
+  {
+    "symbol": "TITAN.NS",
+    "price": "3904.20",
+    "ema200": "3524.24",
+    "rsi": "68.25",
+    "signal": "NEUTRAL"
+  },
+  {
+    "symbol": "SUNPHARMA.NS",
+    "price": "1779.70",
+    "ema200": "1687.31",
+    "rsi": "72.46",
+    "signal": "NEUTRAL"
+  },
+  {
+    "symbol": "ULTRACEMCO.NS",
+    "price": "11729.00",
+    "ema200": "11932.68",
+    "rsi": "40.34",
+    "signal": "NEUTRAL"
+  },
+  {
+    "symbol": "BAJAJFINSV.NS",
+    "price": "2052.40",
+    "ema200": "1970.61",
+    "rsi": "47.19",
+    "signal": "NEUTRAL"
+  },
+  {
+    "symbol": "NESTLEIND.NS",
+    "price": "1280.70",
+    "ema200": "1200.25",
+    "rsi": "62.65",
+    "signal": "NEUTRAL"
+  },
+  {
+    "symbol": "WIPRO.NS",
+    "price": "244.49",
+    "ema200": "255.42",
+    "rsi": "52.09",
+    "signal": "NEUTRAL"
+  },
+  {
+    "symbol": "M&M.NS",
+    "price": "3749.60",
+    "ema200": "3269.33",
+    "rsi": "63.09",
+    "signal": "NEUTRAL"
+  },
+  {
+    "symbol": "TATASTEEL.NS",
+    "price": "168.00",
+    "ema200": "162.25",
+    "rsi": "34.15",
+    "signal": "BUY"
+  },
+  {
+    "symbol": "POWERGRID.NS",
+    "price": "277.60",
+    "ema200": "292.07",
+    "rsi": "48.14",
+    "signal": "NEUTRAL"
+  },
+  {
+    "symbol": "JSWSTEEL.NS",
+    "price": "1140.30",
+    "ema200": "1067.28",
+    "rsi": "40.61",
+    "signal": "NEUTRAL"
+  },
+  {
+    "symbol": "NTPC.NS",
+    "price": "326.65",
+    "ema200": "341.26",
+    "rsi": "38.94",
+    "signal": "NEUTRAL"
+  },
+  {
+    "symbol": "HINDUNILVR.NS",
+    "price": "2433.70",
+    "ema200": "2474.27",
+    "rsi": "43.15",
+    "signal": "NEUTRAL"
+  },
+  {
+    "symbol": "GRASIM.NS",
+    "price": "2734.80",
+    "ema200": "2739.42",
+    "rsi": "39.09",
+    "signal": "NEUTRAL"
+  },
+  {
+    "symbol": "COALINDIA.NS",
+    "price": "378.20",
+    "ema200": "394.94",
+    "rsi": "42.63",
+    "signal": "NEUTRAL"
+  },
+  {
+    "symbol": "ADANIENT.NS",
+    "price": "2422.30",
+    "ema200": "2489.19",
+    "rsi": "47.23",
+    "signal": "NEUTRAL"
+  },
+  {
+    "symbol": "ADANIPORTS.NS",
+    "price": "1479.80",
+    "ema200": "1377.13",
+    "rsi": "55.28",
+    "signal": "NEUTRAL"
+  },
+  {
+    "symbol": "TATAMOTORS.NS",
+    "price": "362.25",
+    "ema200": "642.03",
+    "rsi": "17.77",
+    "signal": "NEUTRAL"
+  },
+  {
+    "symbol": "DIVISLAB.NS",
+    "price": "6373.00",
+    "ema200": "6198.70",
+    "rsi": "41.64",
+    "signal": "NEUTRAL"
+  },
+  {
+    "symbol": "DRREDDY.NS",
+    "price": "1243.90",
+    "ema200": "1254.11",
+    "rsi": "52.23",
+    "signal": "NEUTRAL"
+  },
+  {
+    "symbol": "EICHERMOT.NS",
+    "price": "7134.50",
+    "ema200": "6034.73",
+    "rsi": "63.20",
+    "signal": "NEUTRAL"
+  },
+  {
+    "symbol": "CIPLA.NS",
+    "price": "1511.80",
+    "ema200": "1523.23",
+    "rsi": "43.53",
+    "signal": "NEUTRAL"
+  },
+  {
+    "symbol": "ONGC.NS",
+    "price": "246.95",
+    "ema200": "247.90",
+    "rsi": "45.66",
+    "signal": "NEUTRAL"
+  },
+  {
+    "symbol": "BPCL.NS",
+    "price": "364.55",
+    "ema200": "325.23",
+    "rsi": "55.87",
+    "signal": "NEUTRAL"
+  },
+  {
+    "symbol": "HEROMOTOCO.NS",
+    "price": "6002.50",
+    "ema200": "4911.55",
+    "rsi": "74.92",
+    "signal": "NEUTRAL"
+  },
+  {
+    "symbol": "BRITANNIA.NS",
+    "price": "5813.00",
+    "ema200": "5679.48",
+    "rsi": "42.70",
+    "signal": "NEUTRAL"
+  },
+  {
+    "symbol": "TECHM.NS",
+    "price": "1461.50",
+    "ema200": "1513.26",
+    "rsi": "55.65",
+    "signal": "NEUTRAL"
+  },
+  {
+    "symbol": "HINDALCO.NS",
+    "price": "777.70",
+    "ema200": "716.37",
+    "rsi": "42.12",
+    "signal": "NEUTRAL"
+  },
+  {
+    "symbol": "INDUSINDBK.NS",
+    "price": "846.55",
+    "ema200": "852.67",
+    "rsi": "63.77",
+    "signal": "NEUTRAL"
+  },
+  {
+    "symbol": "APOLLOHOSP.NS",
+    "price": "7391.00",
+    "ema200": "7333.67",
+    "rsi": "35.42",
+    "signal": "BUY"
+  },
+  {
+    "symbol": "SBILIFE.NS",
+    "price": "2022.50",
+    "ema200": "1781.29",
+    "rsi": "73.52",
+    "signal": "NEUTRAL"
+  },
+  {
+    "symbol": "TATACONSUM.NS",
+    "price": "1183.10",
+    "ema200": "1103.80",
+    "rsi": "57.16",
+    "signal": "NEUTRAL"
+  },
+  {
+    "symbol": "UPL.NS",
+    "price": "750.85",
+    "ema200": "669.86",
+    "rsi": "62.54",
+    "signal": "NEUTRAL"
+  },
+  {
+    "symbol": "BAJAJ-AUTO.NS",
+    "price": "8892.00",
+    "ema200": "8768.49",
+    "rsi": "49.42",
+    "signal": "NEUTRAL"
+  }
+]

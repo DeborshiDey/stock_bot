@@ -1,0 +1,278 @@
+[
+  {
+    "symbol": "RELIANCE.NS",
+    "name": "Reliance Industries Limited",
+    "price": 1546.6,
+    "changePercent": -0.16138403
+  },
+  {
+    "symbol": "HDFCBANK.NS",
+    "name": "HDFC Bank Limited",
+    "price": 998.05,
+    "changePercent": -1.0705247
+  },
+  {
+    "symbol": "ICICIBANK.NS",
+    "name": "ICICI Bank Limited",
+    "price": 1369.5,
+    "changePercent": -0.97613883
+  },
+  {
+    "symbol": "INFY.NS",
+    "name": "Infosys Limited",
+    "price": 1545,
+    "changePercent": 0.5532053
+  },
+  {
+    "symbol": "TCS.NS",
+    "name": "Tata Consultancy Services Limited",
+    "price": 3150.6,
+    "changePercent": 0.18443298
+  },
+  {
+    "symbol": "ITC.NS",
+    "name": "ITC Limited",
+    "price": 407.85,
+    "changePercent": 0.59193337
+  },
+  {
+    "symbol": "AXISBANK.NS",
+    "name": "Axis Bank Limited",
+    "price": 1275.8,
+    "changePercent": -0.73139614
+  },
+  {
+    "symbol": "KOTAKBANK.NS",
+    "name": "Kotak Mahindra Bank Limited",
+    "price": 2087.8,
+    "changePercent": -0.51936454
+  },
+  {
+    "symbol": "SBIN.NS",
+    "name": "State Bank of India",
+    "price": 972.6,
+    "changePercent": -0.9118244
+  },
+  {
+    "symbol": "BHARTIARTL.NS",
+    "name": "Bharti Airtel Limited",
+    "price": 2162.7,
+    "changePercent": 0.20385963
+  },
+  {
+    "symbol": "BAJFINANCE.NS",
+    "name": "Bajaj Finance Limited",
+    "price": 1004.1,
+    "changePercent": -2.3818784
+  },
+  {
+    "symbol": "ASIANPAINT.NS",
+    "name": "Asian Paints Limited",
+    "price": 2876.6,
+    "changePercent": 0.5874554
+  },
+  {
+    "symbol": "MARUTI.NS",
+    "name": "Maruti Suzuki India Limited",
+    "price": 15977,
+    "changePercent": 1.1138535
+  },
+  {
+    "symbol": "HCLTECH.NS",
+    "name": "HCL Technologies Limited",
+    "price": 1608,
+    "changePercent": -2.273005
+  },
+  {
+    "symbol": "TITAN.NS",
+    "name": "Titan Company Limited",
+    "price": 3904.2,
+    "changePercent": 0.046126712
+  },
+  {
+    "symbol": "SUNPHARMA.NS",
+    "name": "Sun Pharmaceutical Industries Limited",
+    "price": 1779.7,
+    "changePercent": 0.12939838
+  },
+  {
+    "symbol": "ULTRACEMCO.NS",
+    "name": "UltraTech Cement Limited",
+    "price": 11729,
+    "changePercent": -0.20420319
+  },
+  {
+    "symbol": "BAJAJFINSV.NS",
+    "name": "Bajaj Finserv Ltd.",
+    "price": 2052.4,
+    "changePercent": -2.0614715
+  },
+  {
+    "symbol": "NESTLEIND.NS",
+    "name": "Nestlé India Limited",
+    "price": 1280.7,
+    "changePercent": 0.11726079
+  },
+  {
+    "symbol": "WIPRO.NS",
+    "name": "Wipro Limited",
+    "price": 244.49,
+    "changePercent": -0.7187481
+  },
+  {
+    "symbol": "M&M.NS",
+    "name": "Mahindra & Mahindra Limited",
+    "price": 3749.6,
+    "changePercent": 0.8851978
+  },
+  {
+    "symbol": "TATASTEEL.NS",
+    "name": "Tata Steel Limited",
+    "price": 168,
+    "changePercent": -2.5861106
+  },
+  {
+    "symbol": "POWERGRID.NS",
+    "name": "Power Grid Corporation of India Limited",
+    "price": 277.6,
+    "changePercent": 0.14429793
+  },
+  {
+    "symbol": "JSWSTEEL.NS",
+    "name": "JSW Steel Limited",
+    "price": 1140.3,
+    "changePercent": -2.5384574
+  },
+  {
+    "symbol": "NTPC.NS",
+    "name": "NTPC Limited",
+    "price": 326.65,
+    "changePercent": 0.01530551
+  },
+  {
+    "symbol": "HINDUNILVR.NS",
+    "name": "Hindustan Unilever Limited",
+    "price": 2433.7,
+    "changePercent": 0.21825272
+  },
+  {
+    "symbol": "GRASIM.NS",
+    "name": "Grasim Industries Limited",
+    "price": 2734.8,
+    "changePercent": -0.50207555
+  },
+  {
+    "symbol": "COALINDIA.NS",
+    "name": "Coal India Limited",
+    "price": 378.2,
+    "changePercent": -0.3819259
+  },
+  {
+    "symbol": "ADANIENT.NS",
+    "name": "Adani Enterprises Limited",
+    "price": 2422.3,
+    "changePercent": -0.9729793
+  },
+  {
+    "symbol": "ADANIPORTS.NS",
+    "name": "Adani Ports and Special Economic Zone Limited",
+    "price": 1479.8,
+    "changePercent": -0.7578249
+  },
+  {
+    "symbol": "DIVISLAB.NS",
+    "name": "Divi's Laboratories Limited",
+    "price": 6373,
+    "changePercent": -1.384913
+  },
+  {
+    "symbol": "DRREDDY.NS",
+    "name": "Dr. Reddy's Laboratories Limited",
+    "price": 1243.9,
+    "changePercent": -0.3764177
+  },
+  {
+    "symbol": "EICHERMOT.NS",
+    "name": "Eicher Motors Limited",
+    "price": 7134.5,
+    "changePercent": 0.12630692
+  },
+  {
+    "symbol": "CIPLA.NS",
+    "name": "Cipla Limited",
+    "price": 1511.8,
+    "changePercent": -1.1378435
+  },
+  {
+    "symbol": "ONGC.NS",
+    "name": "Oil and Natural Gas Corporation Limited",
+    "price": 246.95,
+    "changePercent": -0.44346145
+  },
+  {
+    "symbol": "BPCL.NS",
+    "name": "Bharat Petroleum Corporation Limited",
+    "price": 364.55,
+    "changePercent": -0.13696754
+  },
+  {
+    "symbol": "HEROMOTOCO.NS",
+    "name": "Hero MotoCorp Limited",
+    "price": 6002.5,
+    "changePercent": 0.050004166
+  },
+  {
+    "symbol": "BRITANNIA.NS",
+    "name": "Britannia Industries Limited",
+    "price": 5813,
+    "changePercent": -0.10311051
+  },
+  {
+    "symbol": "TECHM.NS",
+    "name": "Tech Mahindra Limited",
+    "price": 1461.5,
+    "changePercent": 0.37774727
+  },
+  {
+    "symbol": "HINDALCO.NS",
+    "name": "Hindalco Industries Limited",
+    "price": 777.7,
+    "changePercent": -2.7631876
+  },
+  {
+    "symbol": "INDUSINDBK.NS",
+    "name": "IndusInd Bank Limited",
+    "price": 846.55,
+    "changePercent": 2.0677555
+  },
+  {
+    "symbol": "APOLLOHOSP.NS",
+    "name": "Apollo Hospitals Enterprise Limited",
+    "price": 7391,
+    "changePercent": -0.43109256
+  },
+  {
+    "symbol": "SBILIFE.NS",
+    "name": "SBI Life Insurance Company Limited",
+    "price": 2022.5,
+    "changePercent": -0.22692396
+  },
+  {
+    "symbol": "TATACONSUM.NS",
+    "name": "Tata Consumer Products Limited",
+    "price": 1183.1,
+    "changePercent": 0.7837082
+  },
+  {
+    "symbol": "UPL.NS",
+    "name": "UPL Limited",
+    "price": 750.85,
+    "changePercent": -0.35169536
+  },
+  {
+    "symbol": "BAJAJ-AUTO.NS",
+    "name": "Bajaj Auto Limited",
+    "price": 8892,
+    "changePercent": -0.97444177
+  }
+]

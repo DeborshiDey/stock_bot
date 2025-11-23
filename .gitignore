@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Cache files
+nifty50_cache.json
+*.log
+
+# Environment variables
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Debug traces
+debug_trace.log

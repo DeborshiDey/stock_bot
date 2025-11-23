@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NiftyView AI - Premium Trading Intelligence</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Glass Sidebar -->
+        <aside class="sidebar glass-panel">
+            <div class="logo-container">
+                <div class="logo-icon">
+                    <i class="ri-stock-line"></i>
+                </div>
+                <span class="logo-text">NiftyView<span class="highlight">AI</span></span>
+            </div>
+
+            <nav class="main-nav">
+                <a href="#" class="nav-item active"><i class="ri-dashboard-line"></i> <span>Dashboard</span></a>
+                <a href="#" class="nav-item"><i class="ri-line-chart-line"></i> <span>Markets</span></a>
+                <a href="#" class="nav-item"><i class="ri-robot-line"></i> <span>AI Insights</span></a>
+                <a href="#" class="nav-item"><i class="ri-newspaper-line"></i> <span>News</span></a>
+                <a href="#" class="nav-item"><i class="ri-settings-4-line"></i> <span>Settings</span></a>
+            </nav>
+
+            <div class="user-profile">
+                <div class="avatar">JD</div>
+                <div class="user-info">
+                    <span class="name">John Doe</span>
+                    <span class="plan">Pro Plan</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Top Header -->
+            <header class="top-header">
+                <div class="search-bar glass-input">
+                    <i class="ri-search-line"></i>
+                    <input type="text" placeholder="Search stocks, indices...">
+                </div>
+                <div class="header-actions">
+                    <div class="market-status glass-badge" id="marketStatusIndicator">
+                        <span class="status-dot" id="statusDot"></span>
+                        <span id="statusText">Market Closed</span>
+                    </div>
+                    <button class="btn-icon glass-btn"><i class="ri-notification-3-line"></i></button>
+                </div>
+            </header>
+
+            <!-- Dashboard Grid -->
+            <div class="dashboard-grid">
+                <!-- Ticker Tape (Top) -->
+                <div class="ticker-section glass-panel">
+                    <div class="ticker-wrap">
+                        <div class="ticker-move" id="tickerTape">
+                            <!-- Injected via JS -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main Chart Area -->
+                <section class="chart-section glass-panel">
+                    <div class="chart-header">
+                        <div class="stock-info">
+                            <h1 id="chartSymbol">NIFTY 50</h1>
+                            <div class="price-block">
+                                <span class="current-price" id="chartPrice">--</span>
+                                <span class="price-change" id="chartChange">--</span>
+                            </div>
+                        </div>
+                        <div class="chart-actions">
+                            <div class="time-selector glass-segment">
+                                <button class="time-btn active">1D</button>
+                                <button class="time-btn">1W</button>
+                                <button class="time-btn">1M</button>
+                                <button class="time-btn">1Y</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="tvChartContainer" class="chart-canvas-container"></div>
+                </section>
+
+                <!-- Right Sidebar (Watchlist & AI) -->
+                <aside class="right-panel">
+                    <!-- AI Prediction Card -->
+                    <div class="ai-card glass-panel gradient-border">
+                        <div class="card-header">
+                            <h3><i class="ri-magic-line"></i> AI Forecast</h3>
+                            <span class="live-badge">LIVE</span>
+                        </div>
+                        <div class="ai-content" id="aiPredictionContent">
+                            <div class="prediction-main">
+                                <span class="prediction-label">Trend</span>
+                                <span class="prediction-value" id="aiTrend">ANALYZING...</span>
+                            </div>
+                            <div class="confidence-meter">
+                                <div class="meter-label">
+                                    <span>Confidence</span>
+                                    <span id="aiConfidence">0%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" id="aiConfidenceFill" style="width: 0%"></div>
+                                </div>
+                            </div>
+                            <div class="ai-price-target">
+                                <span>Target:</span>
+                                <span id="aiTargetPrice">--</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Watchlist -->
+                    <div class="watchlist-card glass-panel">
+                        <div class="card-header">
+                            <h3>Watchlist</h3>
+                            <button class="btn-icon-sm"><i class="ri-add-line"></i></button>
+                        </div>
+                        <div class="watchlist-list" id="watchlist">
+                            <!-- Injected via JS -->
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </main>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/lightweight-charts@4.0.0/dist/lightweight-charts.standalone.production.js"></script>
+    <script src="app.js?v=3"></script>
+</body>
+
+</html>
